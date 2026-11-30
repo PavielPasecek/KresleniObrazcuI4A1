@@ -119,8 +119,11 @@ namespace KresleniObrazcu
     object sender, RoutedEventArgs e)
         {
             int vybranyObrazec = lstObrazce.SelectedIndex;
+            platno.Children.RemoveAt(vybranyObrazec);
             obrazce.RemoveAt(vybranyObrazec);
-            lstObrazce.SelectedItem = null;
+            lstObrazce.Items.RemoveAt(vybranyObrazec);
+
+
         }
     }
 }
