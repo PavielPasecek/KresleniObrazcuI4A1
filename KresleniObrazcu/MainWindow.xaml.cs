@@ -114,5 +114,12 @@ namespace KresleniObrazcu
             obrazce.Clear();
             lstObrazce.Items.Clear();
         }
+        private void BtnSmazat_Jeden_Click(
+    object sender, RoutedEventArgs e)
+        {
+            int vybranyObrazec = lstObrazce.SelectedIndex;
+            obrazce.RemoveAt(vybranyObrazec);
+            
+        }
     }
 }
