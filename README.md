@@ -1,1 +1,1 @@
-Do tohoto dokumentu brzy nebude mít přístup Jan Dan
+Do tohoto dokumentu brzy nebude mít přístup JackD8752
