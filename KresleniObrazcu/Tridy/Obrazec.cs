@@ -30,5 +30,7 @@ namespace KresleniObrazcu.Tridy
             Width = w; 
             Height = h;
         }
+
+        public abstract double ZjistiObsah();
     }
 }

@@ -30,5 +30,10 @@ namespace KresleniObrazcu.Tridy
         {
 
         }
+
+        public override double ZjistiObsah()
+        {
+            return Width * Height;
+        }
     }
 }

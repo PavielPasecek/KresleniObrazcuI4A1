@@ -29,5 +29,9 @@ namespace KresleniObrazcu.Tridy
         {
 
         }
+        public override double ZjistiObsah()
+        {
+            return double.Round((Width * 0.25f * Height * Math.PI), 3);
+        }
     }
 }

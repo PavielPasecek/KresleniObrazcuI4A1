@@ -103,7 +103,8 @@ namespace KresleniObrazcu
                 $"{obrazec.GetType().Name} " +
                 $"X: {x:F0}, Y: {y:F0}, " +
                 $"čára: {obrazec.TloustkaCary}" + 
-                $"Barva: {obrazec.Vypln.ToString()}"
+                $"Barva: {obrazec.Vypln.ToString()}" + 
+                $"Obsah: {obrazec.ZjistiObsah().ToString()}px"
                 );
         }
 
@@ -119,7 +120,7 @@ namespace KresleniObrazcu
         {
             int vybranyObrazec = lstObrazce.SelectedIndex;
             obrazce.RemoveAt(vybranyObrazec);
-            
+            lstObrazce.SelectedItem = null;
         }
     }
 }
